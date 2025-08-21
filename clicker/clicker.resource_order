@@ -1,0 +1,25 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Animation Curves","order":9,"path":"folders/Animation Curves.yy",},
+    {"name":"Extensions","order":11,"path":"folders/Extensions.yy",},
+    {"name":"Fonts","order":6,"path":"folders/Fonts.yy",},
+    {"name":"Notes","order":10,"path":"folders/Notes.yy",},
+    {"name":"Objects","order":8,"path":"folders/Objects.yy",},
+    {"name":"Particle Systems","order":14,"path":"folders/Particle Systems.yy",},
+    {"name":"Paths","order":3,"path":"folders/Paths.yy",},
+    {"name":"Rooms","order":12,"path":"folders/Rooms.yy",},
+    {"name":"Scripts","order":4,"path":"folders/Scripts.yy",},
+    {"name":"Sequences","order":13,"path":"folders/Sequences.yy",},
+    {"name":"Shaders","order":5,"path":"folders/Shaders.yy",},
+    {"name":"Sounds","order":2,"path":"folders/Sounds.yy",},
+    {"name":"Tile Sets","order":1,"path":"folders/Tile Sets.yy",},
+    {"name":"Timelines","order":7,"path":"folders/Timelines.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Obj_buff_velocidade","order":2,"path":"objects/Obj_buff_velocidade/Obj_buff_velocidade.yy",},
+    {"name":"Obj_desenhador","order":3,"path":"objects/Obj_desenhador/Obj_desenhador.yy",},
+    {"name":"Obj_restaurant","order":1,"path":"objects/Obj_restaurant/Obj_restaurant.yy",},
+    {"name":"Spr_restaurant","order":1,"path":"sprites/Spr_restaurant/Spr_restaurant.yy",},
+    {"name":"Sprite3","order":2,"path":"sprites/Sprite3/Sprite3.yy",},
+  ],
+}
